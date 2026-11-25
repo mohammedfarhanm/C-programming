@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include<string.h>
+int main()
+{
+    char coursedes[100],keyword[20];
+    printf("enter course description");
+    fgets(coursedes,sizeof(coursedes),stdin);
+    printf("enter keyword");
+    fgets(keyword,sizeof(keyword),stdin);
+    if(strstr(coursedes,keyword)!=NULL){
+    printf("keyword %s is found",keyword);
+    }
+    else{
+    printf("keyword %s is not found");
+
+    }
+
+
+    return 0;
+}

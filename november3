@@ -1,0 +1,33 @@
+#include <stdio.h>
+#include <stdlib.h>
+void swapBalances(float *a, float *b){
+if(a==NULL||b==NULL){
+return;
+}
+float temp=*a;
+*a=*b;
+*b=temp;
+}
+int main(void){
+float balance1,balance2;
+printf("enter ");
+if(scanf("%f",&balance1)!=1){
+printf("invalid output\n");
+return 1;
+}
+printf("enter balance of acc 2");
+if(scanf("%f",&balance2!=1)){
+printf("invalid output\n");
+return 1;
+}
+printf("before swapping");
+printf("balance of acc 1=%.2f",balance1);
+printf("balance of acc 2%.2f",balance2);
+
+swapBalances(&balance1,&balance2);
+printf("after swapping");
+printf("balance of acc 1=%.2f",balance1);
+printf("balance of acc 2%.2f",balance2);
+return 0;
+
+}
