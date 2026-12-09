@@ -1,0 +1,41 @@
+#include <stdio.h>
+#include <stdlib.h>
+struct Book{
+    char title[100];
+    char author[100];
+    int year;
+};
+int main()
+{
+    struct Book b[50];
+    int n,i;
+
+    printf("enter number of books");
+    scanf("%d",&n);
+    getchar();
+
+    for(i=1;i<=n;i++){
+     printf("enter details of book %d",i+1);
+
+
+     printf("enter author");
+     fgets(b[i].title,sizeof(b[i].title),stdin);
+
+     printf("enter title");
+     fgets(b[i].author,sizeof(b[i].author),stdin);
+
+     printf("enter year of publication");
+     scanf("%d",&b[i].year);
+     getchar();
+    }
+
+    printf("\n\n Displaying book information");
+     for(i=1;i<=n;i++){
+     printf("book %d",i+1);
+     printf("title:%s\n",b[i].title);
+     printf("author:%s\n",b[i].author);
+     printf("year:%s\n",b[i].year);
+     }
+
+    return 0;
+}
